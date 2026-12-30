@@ -1,0 +1,16 @@
+# Terraform local binaries & state
+**/.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfvars
+
+# AWS & SSH private keys (NEVER push these)
+*.pem
+*.ppk
+credentials
+.env
+
+# Helm charts & temporary files
+chaos-mesh/
+*.tgz
